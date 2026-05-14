@@ -1,0 +1,17 @@
+version: '3'
+services:
+  recharge:
+    build: recharge/
+    ports:
+      - "8012:80"
+
+  scan:
+    build: scan/
+    ports:
+      - "8013:80"
+
+  train:
+    build: train/
+    ports:
+      - "8014:80"
+
